@@ -1,0 +1,23 @@
+# Dataset (hon 400 MB, tai tu link cua de bai)
+dataset/
+
+# Ket qua sinh ra khi chay, chi giu mo hinh da train va lich su train
+runs/*
+!runs/train/
+runs/train/*
+!runs/train/results.csv
+!runs/train/weights/
+runs/train/weights/*
+!runs/train/weights/best.pt
+results/
+yolo11s.pt
+
+# Bao cao nop rieng
+BaoCao_Lab5.pdf
+report_images/
+
+# Python, cong cu
+__pycache__/
+*.pyc
+.venv/
+.claude/

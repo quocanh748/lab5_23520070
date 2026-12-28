@@ -1,0 +1,50 @@
+{
+  "all": {
+    "precision": 0.9231790545825699,
+    "recall": 0.833531681417945,
+    "mAP50": 0.8844915788282854,
+    "mAP50-95": 0.5963458090640724
+  },
+  "with_mask": {
+    "precision": 0.9656294931421007,
+    "recall": 0.870705039579988,
+    "mAP50": 0.929069597895069,
+    "mAP50-95": 0.6410371334169398
+  },
+  "without_mask": {
+    "precision": 0.8807286160230391,
+    "recall": 0.7963583232559018,
+    "mAP50": 0.8399135597615018,
+    "mAP50-95": 0.5516544847112052
+  },
+  "by_size (total, found, correct class)": {
+    "<16px": [
+      155,
+      128,
+      123
+    ],
+    "16-32px": [
+      200,
+      187,
+      184
+    ],
+    ">32px": [
+      231,
+      219,
+      216
+    ]
+  },
+  "confusion at conf=0.25": {
+    "with_mask": {
+      "with_mask": 437,
+      "without_mask": 9,
+      "missed": 38
+    },
+    "without_mask": {
+      "with_mask": 2,
+      "without_mask": 86,
+      "missed": 14
+    }
+  },
+  "false positives": 72
+}
